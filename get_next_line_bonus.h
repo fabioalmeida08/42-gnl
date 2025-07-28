@@ -17,7 +17,10 @@
 #  define BUFFER_SIZE 1024
 # endif // !BUFFER_SIZE
 
-# define MAX_FD 1048576
+# ifndef MAX_FD
+#  define MAX_FD 1048576
+# endif // !MAX_FD
+
 # include <stdlib.h>
 # include <unistd.h>
 
